@@ -1,67 +1,65 @@
 # Chapter 01 – Exercises
 
-Try these exercises after studying the Chapter 01 notes. Write your answers and C programs in the `Code` folder.
+## C Programming Fundamentals
 
-## Exercise 1 – Understand C
+Try each task yourself before checking any solution. These exercises practise the concepts covered in Chapter 01.
 
-Answer in your own words:
+### Task 1 – Personal Introduction
 
-1. What is C programming?
-2. Write two areas where C is used.
-3. Which function is the starting point of a C program?
-4. What does `printf()` do?
+**Question:** Write a C program that displays your:
 
-## Exercise 2 – Identify the Parts
+- Name
+- Age
+- City
+- University
 
-For each statement, identify the data type, variable name, and value.
+### Task 2 – Student Marks
 
-1. `int age = 19;`
-2. `float marks = 87.5f;`
-3. `char grade = 'A';`
+**Question:** Create variables for a student's roll number, marks, and grade. Display their values.
 
-## Exercise 3 – Variable Names
+### Task 3 – User Age
 
-Write **Valid** or **Invalid** for each variable name:
+**Question:** Ask the user to enter their age using `scanf()`. Display the entered age using `printf()`.
 
-1. `studentAge`
-2. `2marks`
-3. `total_marks`
-4. `student name`
-5. `int`
+### Task 4 – Rectangle Information
 
-## Exercise 4 – Predict the Output
-
-What will this program display?
-
-```c
-#include <stdio.h>
-
-int main()
-{
-    int age = 20;
-    printf("%d", age);
-
-    return 0;
-}
-```
-
-## Exercise 5 – Input and Output
-
-Write a program that asks the user for their age and then displays it.
-
-## Exercise 6 – Two Numbers
-
-Write a program that takes two integers from the user and displays both numbers.
-
-## Exercise 7 – Student Information
-
-Write a program that displays your name, city, and university using `printf()`.
+**Question:** Ask the user to enter the length and width of a rectangle. Display both values. Calculating the area is optional practice.
 
 ---
 
+## Learning Objectives
+
+After completing these exercises, you should understand:
+
+- Basic C program structure
+- Variables and data types
+- `printf()` function
+- `scanf()` function
+- Format specifiers
+- User input and output
+
+## Instructions
+
+1. Write each program yourself.
+2. Run each program in a C compiler.
+3. Check the output.
+4. Fix errors if any.
+5. Save your completed programs in the Chapter-01 Code folder.
+
+**Practice rule:** Try solving each task without copying a solution first.
+
+## Exercise Files
+
+Starter files are provided in this folder. Read the TODO comment in each file and complete the program yourself.
+
+- `Task-01-Personal-Introduction.c`
+- `Task-02-Student-Marks.c`
+- `Task-03-User-Age.c`
+- `Task-04-Rectangle-Information.c`
+
 ## Self-Check
 
-- [ ] I attempted every question.
-- [ ] I wrote and ran the programs.
-- [ ] I checked my output.
-- [ ] I corrected my mistakes.
+- [ ] I attempted all four tasks.
+- [ ] I used suitable data types and format specifiers.
+- [ ] I compiled and ran each program.
+- [ ] I checked and corrected my output.
